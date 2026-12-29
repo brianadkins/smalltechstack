@@ -16,10 +16,10 @@
   },
   "dependencies": {
     "@astrojs/rss": "^4.0.19",
-    "astro": "^7.2.9"
+    "astro": "^7.4.7"
   },
   "devDependencies": {
-    "wrangler": "^4.33.1"
+    "wrangler": "^4.177.0"
   },
   "allowScripts": {
     "esbuild": true
